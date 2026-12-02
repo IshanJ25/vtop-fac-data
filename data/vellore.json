@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01::01:08:27",
+  "generatedAt": "2026-12-02::08:50:53",
   "data": [
     {
       "emp_id": "15278",
@@ -44,10 +44,6 @@
     {
       "emp_id": "23006",
       "name": "AAYUSHI GARG"
-    },
-    {
-      "emp_id": "20574",
-      "name": "ABARNA S"
     },
     {
       "emp_id": "21348",
@@ -302,10 +298,6 @@
       "name": "AJU D"
     },
     {
-      "emp_id": "20698",
-      "name": "AKANKSHA C"
-    },
-    {
       "emp_id": "23492",
       "name": "AKASH M"
     },
@@ -490,10 +482,6 @@
       "name": "AMUTHA PRABHA N"
     },
     {
-      "emp_id": "22702",
-      "name": "AMUTHAN S"
-    },
-    {
       "emp_id": "22048",
       "name": "ANAGHA ANOOP"
     },
@@ -524,10 +512,6 @@
     {
       "emp_id": "16188",
       "name": "ANAND BIHARI"
-    },
-    {
-      "emp_id": "20539",
-      "name": "ANAND K"
     },
     {
       "emp_id": "21342",
@@ -562,10 +546,6 @@
       "name": "ANANDA KUMAR S"
     },
     {
-      "emp_id": "20619",
-      "name": "ANANDA NATARAJAN V"
-    },
-    {
       "emp_id": "23838",
       "name": "ANANDHAKRISHNAN T"
     },
@@ -590,16 +570,8 @@
       "name": "ANBALAGAN M"
     },
     {
-      "emp_id": "19568",
-      "name": "ANBARASA KUMAR A"
-    },
-    {
       "emp_id": "10162",
       "name": "ANBARASAN P"
-    },
-    {
-      "emp_id": "10483",
-      "name": "ANBARASI M"
     },
     {
       "emp_id": "21572",
@@ -678,10 +650,6 @@
       "name": "ANITHA A"
     },
     {
-      "emp_id": "20487",
-      "name": "ANITHA AUXILIA S"
-    },
-    {
       "emp_id": "10792",
       "name": "ANITHA DEVI V"
     },
@@ -712,10 +680,6 @@
     {
       "emp_id": "21992",
       "name": "ANJALY JOSE"
-    },
-    {
-      "emp_id": "20562",
-      "name": "ANJANA B S"
     },
     {
       "emp_id": "21889",
@@ -822,10 +786,6 @@
       "name": "ANTONY ILAVARASAN P"
     },
     {
-      "emp_id": "20542",
-      "name": "ANTONY MARY V"
-    },
-    {
       "emp_id": "22546",
       "name": "ANTONY SEBA P"
     },
@@ -840,10 +800,6 @@
     {
       "emp_id": "23582",
       "name": "ANU PRIA LASHMI K S"
-    },
-    {
-      "emp_id": "22672",
-      "name": "ANU ROOPA DEVI S"
     },
     {
       "emp_id": "15957",
@@ -880,10 +836,6 @@
     {
       "emp_id": "10521",
       "name": "ANURADHA J"
-    },
-    {
-      "emp_id": "23107",
-      "name": "ANURADHA T"
     },
     {
       "emp_id": "21609",
@@ -956,10 +908,6 @@
     {
       "emp_id": "24399",
       "name": "APOORVA K V"
-    },
-    {
-      "emp_id": "23616",
-      "name": "APOORVA RAJEEV"
     },
     {
       "emp_id": "21205",
@@ -1082,20 +1030,12 @@
       "name": "ARUL P"
     },
     {
-      "emp_id": "22657",
-      "name": "ARULGNANASELVI B"
-    },
-    {
       "emp_id": "18875",
       "name": "ARULKUMAR V"
     },
     {
       "emp_id": "10680",
       "name": "ARULMOZHIVARMAN P"
-    },
-    {
-      "emp_id": "20612",
-      "name": "ARULMURUGAN P"
     },
     {
       "emp_id": "16352",
@@ -1200,10 +1140,6 @@
     {
       "emp_id": "13610",
       "name": "ARUNA SINGH"
-    },
-    {
-      "emp_id": "20482",
-      "name": "ARUNA V S"
     },
     {
       "emp_id": "10528",
@@ -1370,10 +1306,6 @@
       "name": "ASHUTOSH MAHAJAN"
     },
     {
-      "emp_id": "20579",
-      "name": "ASHWINI U"
-    },
-    {
       "emp_id": "20957",
       "name": "ASHWINI V"
     },
@@ -1478,10 +1410,6 @@
       "name": "ATUL THAKRE"
     },
     {
-      "emp_id": "22671",
-      "name": "AUROBINDO S"
-    },
-    {
       "emp_id": "21971",
       "name": "AVALAKUNTA NITHISHDURGA"
     },
@@ -1520,10 +1448,6 @@
     {
       "emp_id": "20978",
       "name": "AZZA KEERTHI"
-    },
-    {
-      "emp_id": "22580",
-      "name": "BABU E"
     },
     {
       "emp_id": "22468",
@@ -1646,10 +1570,6 @@
       "name": "BALAKRISHNAN S"
     },
     {
-      "emp_id": "20603",
-      "name": "BALAMURUGAN A"
-    },
-    {
       "emp_id": "13961",
       "name": "BALAMURUGAN J"
     },
@@ -1708,10 +1628,6 @@
     {
       "emp_id": "22547",
       "name": "BANUPRIYA R"
-    },
-    {
-      "emp_id": "20693",
-      "name": "BARANIVEL L"
     },
     {
       "emp_id": "22982",
@@ -1790,10 +1706,6 @@
       "name": "BHAGYA RATHI"
     },
     {
-      "emp_id": "20582",
-      "name": "BHANUPRAKASH T V A"
-    },
-    {
       "emp_id": "19692",
       "name": "BHARANI DHARAN N"
     },
@@ -1812,10 +1724,6 @@
     {
       "emp_id": "22853",
       "name": "BHARATHI K A"
-    },
-    {
-      "emp_id": "22674",
-      "name": "BHARATHI S"
     },
     {
       "emp_id": "22156",
@@ -1942,10 +1850,6 @@
       "name": "BIJI C L"
     },
     {
-      "emp_id": "20594",
-      "name": "BIJILSON MANSINGH B"
-    },
-    {
       "emp_id": "14054",
       "name": "BIKASH ROUTH"
     },
@@ -1970,20 +1874,12 @@
       "name": "BISWAJIT DWIVEDY"
     },
     {
-      "emp_id": "20183",
-      "name": "BLESSY SHARON SAMJOSE"
-    },
-    {
       "emp_id": "21571",
       "name": "BOGOLU KARNAKAR REDDY"
     },
     {
       "emp_id": "22315",
       "name": "BOLLEDDU SATHVIK NICHEL"
-    },
-    {
-      "emp_id": "20695",
-      "name": "BONTHU CHANDRA PRAVEEN"
     },
     {
       "emp_id": "12392",
@@ -1996,10 +1892,6 @@
     {
       "emp_id": "13595",
       "name": "BOOPATHI M"
-    },
-    {
-      "emp_id": "20544",
-      "name": "BOOPATHI T"
     },
     {
       "emp_id": "22980",
@@ -2016,10 +1908,6 @@
     {
       "emp_id": "12563",
       "name": "BRIJENDRA SINGH"
-    },
-    {
-      "emp_id": "20545",
-      "name": "BRINDAVAN T V"
     },
     {
       "emp_id": "12383",
@@ -2060,10 +1948,6 @@
     {
       "emp_id": "17061",
       "name": "CHANDAN MAITY"
-    },
-    {
-      "emp_id": "22686",
-      "name": "CHANDNI SATISHCHANDRA SHARMA"
     },
     {
       "emp_id": "14822",
@@ -2342,10 +2226,6 @@
       "name": "DEEPA G"
     },
     {
-      "emp_id": "20472",
-      "name": "DEEPA J"
-    },
-    {
       "emp_id": "12354",
       "name": "DEEPA K"
     },
@@ -2434,10 +2314,6 @@
       "name": "DEEPIKA PRIYANKA KAMMILI"
     },
     {
-      "emp_id": "20566",
-      "name": "DEEPIKA R"
-    },
-    {
       "emp_id": "13427",
       "name": "DEEPIKA RANI SONA"
     },
@@ -2480,10 +2356,6 @@
     {
       "emp_id": "23446",
       "name": "DESAI SHRENIK UDAY"
-    },
-    {
-      "emp_id": "22677",
-      "name": "DESIKAN S"
     },
     {
       "emp_id": "23494",
@@ -2682,10 +2554,6 @@
       "name": "DHIVYAA C R"
     },
     {
-      "emp_id": "22579",
-      "name": "DHIVYALAKSHMI V"
-    },
-    {
       "emp_id": "14453",
       "name": "DHRITIMAN GUPTA"
     },
@@ -2728,10 +2596,6 @@
     {
       "emp_id": "23753",
       "name": "DINESH KUMAR B"
-    },
-    {
-      "emp_id": "20497",
-      "name": "DINESH KUMAR D"
     },
     {
       "emp_id": "23758",
@@ -2814,14 +2678,6 @@
       "name": "DIVYA P"
     },
     {
-      "emp_id": "20518",
-      "name": "DIVYA S"
-    },
-    {
-      "emp_id": "20523",
-      "name": "DIVYA S"
-    },
-    {
       "emp_id": "24166",
       "name": "DIVYABHARATHI B"
     },
@@ -2866,10 +2722,6 @@
       "name": "DUNSTAN RAJKUMAR A"
     },
     {
-      "emp_id": "20559",
-      "name": "DURAI P"
-    },
-    {
       "emp_id": "11906",
       "name": "DURAI RAJ VINCENT P.M"
     },
@@ -2888,10 +2740,6 @@
     {
       "emp_id": "18819",
       "name": "DURGESH KUMAR"
-    },
-    {
-      "emp_id": "20475",
-      "name": "DWARSALA SIREESHA"
     },
     {
       "emp_id": "22919",
@@ -3378,10 +3226,6 @@
       "name": "GOKULARAMAN B"
     },
     {
-      "emp_id": "20679",
-      "name": "GOLDWYN SUDHAKAR"
-    },
-    {
       "emp_id": "23651",
       "name": "GOLKONDA USHA"
     },
@@ -3518,10 +3362,6 @@
       "name": "GOWTHAMAN V"
     },
     {
-      "emp_id": "20520",
-      "name": "GOWTHAMI K"
-    },
-    {
       "emp_id": "21335",
       "name": "GOWTHAMVASAN V"
     },
@@ -3636,10 +3476,6 @@
     {
       "emp_id": "21347",
       "name": "HARIHARASUDAN D"
-    },
-    {
-      "emp_id": "20517",
-      "name": "HARIKRISHNAN P"
     },
     {
       "emp_id": "21344",
@@ -3826,10 +3662,6 @@
       "name": "INDRA DEVI R"
     },
     {
-      "emp_id": "22659",
-      "name": "INDRADEVI K B"
-    },
-    {
       "emp_id": "14793",
       "name": "INDRAGANDHI V"
     },
@@ -3854,24 +3686,12 @@
       "name": "ISHA R"
     },
     {
-      "emp_id": "22633",
-      "name": "ISHTIAQ MANZOOR"
-    },
-    {
       "emp_id": "21119",
       "name": "ISLABUDEEN M"
     },
     {
-      "emp_id": "20474",
-      "name": "ISSAC NEHA MARGRET"
-    },
-    {
       "emp_id": "21436",
       "name": "ISWAREYA LAKSHIMI V"
-    },
-    {
-      "emp_id": "22582",
-      "name": "ISWARYA P"
     },
     {
       "emp_id": "18864",
@@ -4038,10 +3858,6 @@
       "name": "JANESHWARAN G"
     },
     {
-      "emp_id": "20550",
-      "name": "JANSI PRIYA J"
-    },
-    {
       "emp_id": "10094",
       "name": "JASMIN PEMEENA PRIYADARISINI M"
     },
@@ -4078,10 +3894,6 @@
       "name": "JAYACHANDRAN J"
     },
     {
-      "emp_id": "20543",
-      "name": "JAYAKARA BABU KONDRU"
-    },
-    {
       "emp_id": "14802",
       "name": "JAYAKRISHNA K"
     },
@@ -4096,10 +3908,6 @@
     {
       "emp_id": "12566",
       "name": "JAYAKUMAR S"
-    },
-    {
-      "emp_id": "20606",
-      "name": "JAYAKUMAR V"
     },
     {
       "emp_id": "20980",
@@ -4178,10 +3986,6 @@
       "name": "JAYASREE R"
     },
     {
-      "emp_id": "20583",
-      "name": "JAYASRI A"
-    },
-    {
       "emp_id": "12179",
       "name": "JAYASRI M.A"
     },
@@ -4204,10 +4008,6 @@
     {
       "emp_id": "12803",
       "name": "JEEVA P.A"
-    },
-    {
-      "emp_id": "20527",
-      "name": "JEEVALATHA E"
     },
     {
       "emp_id": "23735",
@@ -4356,10 +4156,6 @@
     {
       "emp_id": "23015",
       "name": "JOHN THOMAS"
-    },
-    {
-      "emp_id": "22698",
-      "name": "JOICE J ANISH"
     },
     {
       "emp_id": "22572",
@@ -4538,10 +4334,6 @@
       "name": "KALI KISHORE REDDY TETALA"
     },
     {
-      "emp_id": "20560",
-      "name": "KALPANA M"
-    },
-    {
       "emp_id": "11624",
       "name": "KALPANA PRIYA D"
     },
@@ -4628,10 +4420,6 @@
     {
       "emp_id": "19695",
       "name": "KANHAIYA LAL PANDEY"
-    },
-    {
-      "emp_id": "20540",
-      "name": "KANIMOZHI A R"
     },
     {
       "emp_id": "22453",
@@ -4846,14 +4634,6 @@
       "name": "KARUNYAN A"
     },
     {
-      "emp_id": "20464",
-      "name": "KASETTI SAI BHARGAV"
-    },
-    {
-      "emp_id": "20453",
-      "name": "KASIBHATLA VISHNU VARDHAN"
-    },
-    {
       "emp_id": "21564",
       "name": "KASIVISWANATHAN S"
     },
@@ -4978,10 +4758,6 @@
       "name": "KAVYA"
     },
     {
-      "emp_id": "20530",
-      "name": "KAVYA S"
-    },
-    {
       "emp_id": "20910",
       "name": "KAVYA S"
     },
@@ -5098,10 +4874,6 @@
       "name": "KITTUR HARISH MALLIKARJUN"
     },
     {
-      "emp_id": "22691",
-      "name": "KOMATHY C"
-    },
-    {
       "emp_id": "21316",
       "name": "KOMMANABOYINA SRAVANI PRIYA"
     },
@@ -5132,10 +4904,6 @@
     {
       "emp_id": "21358",
       "name": "KOTALA SHANMUGAM"
-    },
-    {
-      "emp_id": "20488",
-      "name": "KOTHAKOTA NAVEEN"
     },
     {
       "emp_id": "23545",
@@ -5238,10 +5006,6 @@
       "name": "KULKARNI ACHYUTH RAO"
     },
     {
-      "emp_id": "20607",
-      "name": "KUMAR K"
-    },
-    {
       "emp_id": "11953",
       "name": "KUMAR P J"
     },
@@ -5318,10 +5082,6 @@
       "name": "LAKSHMI PRIYA G G"
     },
     {
-      "emp_id": "20490",
-      "name": "LAKSHMI R"
-    },
-    {
       "emp_id": "22439",
       "name": "LAKSHMI S"
     },
@@ -5384,10 +5144,6 @@
     {
       "emp_id": "22031",
       "name": "LENIN D"
-    },
-    {
-      "emp_id": "20570",
-      "name": "LINCY ANNET ABRAHAM"
     },
     {
       "emp_id": "15835",
@@ -5546,10 +5302,6 @@
       "name": "MAHAKAVIYARASI T"
     },
     {
-      "emp_id": "20503",
-      "name": "MAHALAKSHMI"
-    },
-    {
       "emp_id": "22822",
       "name": "MAHALAKSHMI A K"
     },
@@ -5576,10 +5328,6 @@
     {
       "emp_id": "19643",
       "name": "MAHAMOOD USMAN"
-    },
-    {
-      "emp_id": "20561",
-      "name": "MAHAPACKIALAKSHMI K"
     },
     {
       "emp_id": "16337",
@@ -5798,10 +5546,6 @@
       "name": "MANOHARAN R"
     },
     {
-      "emp_id": "22664",
-      "name": "MANOHARI B"
-    },
-    {
       "emp_id": "22357",
       "name": "MANOJ KUMAR P"
     },
@@ -5938,10 +5682,6 @@
       "name": "MATHUMITHA P"
     },
     {
-      "emp_id": "22583",
-      "name": "MAYUR K L"
-    },
-    {
       "emp_id": "22219",
       "name": "MD AZEEM BASHA A"
     },
@@ -5974,20 +5714,12 @@
       "name": "MEDARAMETLA PRAVEENKUMAR"
     },
     {
-      "emp_id": "22662",
-      "name": "MEENA E"
-    },
-    {
       "emp_id": "22813",
       "name": "MEENA G"
     },
     {
       "emp_id": "21637",
       "name": "MEENA M"
-    },
-    {
-      "emp_id": "20507",
-      "name": "MEENA S"
     },
     {
       "emp_id": "14473",
@@ -6016,10 +5748,6 @@
     {
       "emp_id": "17072",
       "name": "MEENU B"
-    },
-    {
-      "emp_id": "20537",
-      "name": "MEENU JOSE THEKKAN"
     },
     {
       "emp_id": "17073",
@@ -6170,10 +5898,6 @@
       "name": "MOHAMMED USAMA M"
     },
     {
-      "emp_id": "22684",
-      "name": "MOHAMMED YACOOB B A"
-    },
-    {
       "emp_id": "13094",
       "name": "MOHAN C.G"
     },
@@ -6270,10 +5994,6 @@
       "name": "MOHANRAJ K"
     },
     {
-      "emp_id": "20514",
-      "name": "MOHANRAJ S"
-    },
-    {
       "emp_id": "21913",
       "name": "MOHANRAJ T"
     },
@@ -6344,10 +6064,6 @@
     {
       "emp_id": "23380",
       "name": "MONISH R"
-    },
-    {
-      "emp_id": "20510",
-      "name": "MONISHA P"
     },
     {
       "emp_id": "22098",
@@ -6662,10 +6378,6 @@
       "name": "NALLIAH M"
     },
     {
-      "emp_id": "22704",
-      "name": "NAMBI S"
-    },
-    {
       "emp_id": "22220",
       "name": "NAMBIYANDARNAMBI"
     },
@@ -6692,10 +6404,6 @@
     {
       "emp_id": "13678",
       "name": "NANCY VICTOR"
-    },
-    {
-      "emp_id": "22663",
-      "name": "NANDA KISHORE M"
     },
     {
       "emp_id": "11167",
@@ -6764,10 +6472,6 @@
     {
       "emp_id": "10454",
       "name": "NARAYANAMOORTHI M"
-    },
-    {
-      "emp_id": "20531",
-      "name": "NARAYANAN B"
     },
     {
       "emp_id": "15785",
@@ -7002,10 +6706,6 @@
       "name": "NIMMI SHARMA"
     },
     {
-      "emp_id": "20174",
-      "name": "NINA LAZAR"
-    },
-    {
       "emp_id": "24398",
       "name": "NIRAIMATHI J"
     },
@@ -7132,10 +6832,6 @@
     {
       "emp_id": "22311",
       "name": "NIVETHA S"
-    },
-    {
-      "emp_id": "20450",
-      "name": "NIVETHIHA P"
     },
     {
       "emp_id": "23792",
@@ -7342,10 +7038,6 @@
       "name": "PARTHIBAN L"
     },
     {
-      "emp_id": "21541",
-      "name": "PARTHIBAN N"
-    },
-    {
       "emp_id": "19570",
       "name": "PARVATHI R"
     },
@@ -7368,10 +7060,6 @@
     {
       "emp_id": "12568",
       "name": "PATEL TRUPTI NAVINCHANDRA"
-    },
-    {
-      "emp_id": "20476",
-      "name": "PATIL PRIYANKA BHAGWAN"
     },
     {
       "emp_id": "23470",
@@ -7438,10 +7126,6 @@
       "name": "PENCHALA NARASAIAH G"
     },
     {
-      "emp_id": "20556",
-      "name": "PENTA SRAVANI"
-    },
-    {
       "emp_id": "18797",
       "name": "PEREPI RAJARAJESWARI"
     },
@@ -7488,10 +7172,6 @@
     {
       "emp_id": "12342",
       "name": "PODILI KOTESWARAIAH"
-    },
-    {
-      "emp_id": "20569",
-      "name": "POLINATI VINESH"
     },
     {
       "emp_id": "12957",
@@ -7568,10 +7248,6 @@
     {
       "emp_id": "12934",
       "name": "PRABAKAR S"
-    },
-    {
-      "emp_id": "20493",
-      "name": "PRABAKARAN C"
     },
     {
       "emp_id": "13306",
@@ -7770,10 +7446,6 @@
       "name": "PRASANTHA KUMAR N.S"
     },
     {
-      "emp_id": "20558",
-      "name": "PRASANTHI MORTHA"
-    },
-    {
       "emp_id": "22143",
       "name": "PRASATHKUMAR A"
     },
@@ -7870,10 +7542,6 @@
       "name": "PREETHI M"
     },
     {
-      "emp_id": "20578",
-      "name": "PREETHI R"
-    },
-    {
       "emp_id": "23503",
       "name": "PREETHI S"
     },
@@ -7892,10 +7560,6 @@
     {
       "emp_id": "14488",
       "name": "PREMKARTIKKUMAR S R"
-    },
-    {
-      "emp_id": "20506",
-      "name": "PREMKUMAR P"
     },
     {
       "emp_id": "19500",
@@ -8022,10 +7686,6 @@
       "name": "PRIYANGA G"
     },
     {
-      "emp_id": "22722",
-      "name": "PRIYANKA D"
-    },
-    {
       "emp_id": "22150",
       "name": "PRIYANKA J"
     },
@@ -8074,10 +7734,6 @@
       "name": "PUJITHA K"
     },
     {
-      "emp_id": "20511",
-      "name": "PULAGAM MAHESWARI DEVI"
-    },
-    {
       "emp_id": "12293",
       "name": "PULIDINDI VENU GOPAL"
     },
@@ -8116,10 +7772,6 @@
     {
       "emp_id": "23701",
       "name": "PUSHPA LAKSHMI R"
-    },
-    {
-      "emp_id": "20504",
-      "name": "PUSHPA LATHA U"
     },
     {
       "emp_id": "21359",
@@ -8198,20 +7850,12 @@
       "name": "RAGUNATH G"
     },
     {
-      "emp_id": "20596",
-      "name": "RAGUNATH L"
-    },
-    {
       "emp_id": "21672",
       "name": "RAGVENDRA G"
     },
     {
       "emp_id": "12473",
       "name": "RAHAMATHUNNISA U"
-    },
-    {
-      "emp_id": "21160",
-      "name": "RAHUL MANOHAR O"
     },
     {
       "emp_id": "20181",
@@ -8246,10 +7890,6 @@
       "name": "RAJA K"
     },
     {
-      "emp_id": "22666",
-      "name": "RAJA M"
-    },
-    {
       "emp_id": "21561",
       "name": "RAJA NARAYANAN S"
     },
@@ -8280,10 +7920,6 @@
     {
       "emp_id": "21520",
       "name": "RAJALAKSHMI L"
-    },
-    {
-      "emp_id": "20680",
-      "name": "RAJALAKSHMI M"
     },
     {
       "emp_id": "24484",
@@ -8434,10 +8070,6 @@
       "name": "RAJESH N"
     },
     {
-      "emp_id": "20609",
-      "name": "RAJESH N"
-    },
-    {
       "emp_id": "22545",
       "name": "RAJESH P"
     },
@@ -8570,10 +8202,6 @@
       "name": "RAMALINGAM M"
     },
     {
-      "emp_id": "20595",
-      "name": "RAMAN P"
-    },
-    {
       "emp_id": "10613",
       "name": "RAMANATHAN K"
     },
@@ -8658,10 +8286,6 @@
       "name": "RAMESH N"
     },
     {
-      "emp_id": "20615",
-      "name": "RAMESH N"
-    },
-    {
       "emp_id": "13568",
       "name": "RAMESH P.S"
     },
@@ -8732,10 +8356,6 @@
     {
       "emp_id": "12374",
       "name": "RAMYA.G"
-    },
-    {
-      "emp_id": "20541",
-      "name": "RANAGANI MADHAVI"
     },
     {
       "emp_id": "21726",
@@ -8904,10 +8524,6 @@
     {
       "emp_id": "15926",
       "name": "REENU RANI"
-    },
-    {
-      "emp_id": "22661",
-      "name": "REETA S"
     },
     {
       "emp_id": "22733",
@@ -9110,10 +8726,6 @@
       "name": "S. SUNDAR"
     },
     {
-      "emp_id": "22667",
-      "name": "SABAREESAN M"
-    },
-    {
       "emp_id": "13608",
       "name": "SABAREESH V"
     },
@@ -9170,10 +8782,6 @@
       "name": "SAI SARASWATHI V"
     },
     {
-      "emp_id": "22700",
-      "name": "SAI SRI HEMANTHA KONALA"
-    },
-    {
       "emp_id": "23737",
       "name": "SAIKAT CHAKRABORTY"
     },
@@ -9226,10 +8834,6 @@
       "name": "SAKTHIVEL E"
     },
     {
-      "emp_id": "20547",
-      "name": "SAKTHIVEL K"
-    },
-    {
       "emp_id": "21318",
       "name": "SAKTHIVEL K"
     },
@@ -9239,10 +8843,6 @@
     },
     {
       "emp_id": "11259",
-      "name": "SAKTHIVEL P"
-    },
-    {
-      "emp_id": "20605",
       "name": "SAKTHIVEL P"
     },
     {
@@ -9260,10 +8860,6 @@
     {
       "emp_id": "22241",
       "name": "SAKTHIVEL S"
-    },
-    {
-      "emp_id": "20597",
-      "name": "SAKTHIVELRAJAN K"
     },
     {
       "emp_id": "10301",
@@ -9366,14 +8962,6 @@
       "name": "SANDHIYA S"
     },
     {
-      "emp_id": "22694",
-      "name": "SANDHYA M"
-    },
-    {
-      "emp_id": "20600",
-      "name": "SANEESH A S"
-    },
-    {
       "emp_id": "23506",
       "name": "SANGAMI P"
     },
@@ -9402,10 +8990,6 @@
       "name": "SANGEETHA D"
     },
     {
-      "emp_id": "20461",
-      "name": "SANGEETHA E"
-    },
-    {
       "emp_id": "23489",
       "name": "SANGEETHA G"
     },
@@ -9424,10 +9008,6 @@
     {
       "emp_id": "10608",
       "name": "SANGEETHA SUBRAMANIAN"
-    },
-    {
-      "emp_id": "22703",
-      "name": "SANGEETHA V"
     },
     {
       "emp_id": "22232",
@@ -9480,10 +9060,6 @@
     {
       "emp_id": "19611",
       "name": "SANKAR GANESH D"
-    },
-    {
-      "emp_id": "22693",
-      "name": "SANKAR GANESH L"
     },
     {
       "emp_id": "11075",
@@ -9546,10 +9122,6 @@
       "name": "SANTHOSH KUMAR K"
     },
     {
-      "emp_id": "20610",
-      "name": "SANTHOSH KUMAR M"
-    },
-    {
       "emp_id": "15946",
       "name": "SANTHOSH KUMAR S V N"
     },
@@ -9584,10 +9156,6 @@
     {
       "emp_id": "21941",
       "name": "SARAN S"
-    },
-    {
-      "emp_id": "20552",
-      "name": "SARANATHAN L"
     },
     {
       "emp_id": "23016",
@@ -9746,18 +9314,6 @@
       "name": "SARITHA P"
     },
     {
-      "emp_id": "20499",
-      "name": "SARLINRAJ M"
-    },
-    {
-      "emp_id": "20477",
-      "name": "SARMISTHA DIKSHIT"
-    },
-    {
-      "emp_id": "20729",
-      "name": "SARUBALA R"
-    },
-    {
       "emp_id": "10383",
       "name": "SARVESWARI S"
     },
@@ -9772,10 +9328,6 @@
     {
       "emp_id": "22810",
       "name": "SASI KUMAR K V"
-    },
-    {
-      "emp_id": "20608",
-      "name": "SASIDHARAN S"
     },
     {
       "emp_id": "21698",
@@ -9830,10 +9382,6 @@
       "name": "SATHEESH A"
     },
     {
-      "emp_id": "20492",
-      "name": "SATHEESH B"
-    },
-    {
       "emp_id": "20953",
       "name": "SATHEESHKUMAR R"
     },
@@ -9858,10 +9406,6 @@
       "name": "SATHISH A S"
     },
     {
-      "emp_id": "22683",
-      "name": "SATHISH G"
-    },
-    {
       "emp_id": "16208",
       "name": "SATHISH G P"
     },
@@ -9880,10 +9424,6 @@
     {
       "emp_id": "17083",
       "name": "SATHISH KUMAR P"
-    },
-    {
-      "emp_id": "20572",
-      "name": "SATHISH M R"
     },
     {
       "emp_id": "23349",
@@ -9912,10 +9452,6 @@
     {
       "emp_id": "24095",
       "name": "SATHIYA P"
-    },
-    {
-      "emp_id": "20613",
-      "name": "SATHIYA PRIYA L"
     },
     {
       "emp_id": "21660",
@@ -9947,10 +9483,6 @@
     },
     {
       "emp_id": "19602",
-      "name": "SATHYA K"
-    },
-    {
-      "emp_id": "22658",
       "name": "SATHYA K"
     },
     {
@@ -10032,10 +9564,6 @@
     {
       "emp_id": "13390",
       "name": "SAVITHA N"
-    },
-    {
-      "emp_id": "20444",
-      "name": "SAVITHRA T"
     },
     {
       "emp_id": "19718",
@@ -10350,10 +9878,6 @@
       "name": "SHANIDUL HOQUE"
     },
     {
-      "emp_id": "20471",
-      "name": "SHANKAR GANESH C"
-    },
-    {
       "emp_id": "17024",
       "name": "SHANKAR RAMAN DHANUSHKODI"
     },
@@ -10622,10 +10146,6 @@
       "name": "SHYJU T S"
     },
     {
-      "emp_id": "20668",
-      "name": "SHYNI T"
-    },
-    {
       "emp_id": "21355",
       "name": "SIBHI CHAKRAVARTHI R"
     },
@@ -10636,10 +10156,6 @@
     {
       "emp_id": "23094",
       "name": "SIDDHARTHA BHARATHI M P"
-    },
-    {
-      "emp_id": "20485",
-      "name": "SIDDHARTHA SINGHAL"
     },
     {
       "emp_id": "18816",
@@ -10894,20 +10410,12 @@
       "name": "SONU"
     },
     {
-      "emp_id": "20616",
-      "name": "SONU ASHRITHA K S"
-    },
-    {
       "emp_id": "21944",
       "name": "SONU JOSEPH"
     },
     {
       "emp_id": "24400",
       "name": "SOORAJ T R"
-    },
-    {
-      "emp_id": "20585",
-      "name": "SOPHIA SINDHUJA N"
     },
     {
       "emp_id": "21949",
@@ -11062,20 +10570,12 @@
       "name": "SRI HARSHA S"
     },
     {
-      "emp_id": "20696",
-      "name": "SRI MURALI V K"
-    },
-    {
       "emp_id": "21171",
       "name": "SRI PREETHAA K R"
     },
     {
       "emp_id": "21480",
       "name": "SRI RAJALAKSHMI B"
-    },
-    {
-      "emp_id": "23110",
-      "name": "SRI RAM GANESH S"
     },
     {
       "emp_id": "13342",
@@ -11088,10 +10588,6 @@
     {
       "emp_id": "20161",
       "name": "SRIDEVI S"
-    },
-    {
-      "emp_id": "20466",
-      "name": "SRIDEVI V R"
     },
     {
       "emp_id": "16212",
@@ -11194,10 +10690,6 @@
       "name": "SRIVAITHEESWARI M"
     },
     {
-      "emp_id": "22696",
-      "name": "SRIVANDHANA J"
-    },
-    {
       "emp_id": "12357",
       "name": "SRIVANI A"
     },
@@ -11228,14 +10720,6 @@
     {
       "emp_id": "22403",
       "name": "SUBALAKSHMI D"
-    },
-    {
-      "emp_id": "20549",
-      "name": "SUBASH S"
-    },
-    {
-      "emp_id": "20525",
-      "name": "SUBASH T"
     },
     {
       "emp_id": "22786",
@@ -11280,10 +10764,6 @@
     {
       "emp_id": "10919",
       "name": "SUBHASHINI R"
-    },
-    {
-      "emp_id": "10711",
-      "name": "SUBHASHREE V"
     },
     {
       "emp_id": "23815",
@@ -11482,10 +10962,6 @@
       "name": "SUGAVANAM M"
     },
     {
-      "emp_id": "20440",
-      "name": "SUGEERTHI M S"
-    },
-    {
       "emp_id": "23820",
       "name": "SUGUMAR R"
     },
@@ -11654,10 +11130,6 @@
       "name": "SUNITA NAYAK"
     },
     {
-      "emp_id": "20505",
-      "name": "SUNITHA G"
-    },
-    {
       "emp_id": "19756",
       "name": "SUNITHA K"
     },
@@ -11706,10 +11178,6 @@
       "name": "SURESH G"
     },
     {
-      "emp_id": "20620",
-      "name": "SURESH KUMAR A"
-    },
-    {
       "emp_id": "22169",
       "name": "SURESH KUMAR B"
     },
@@ -11738,24 +11206,12 @@
       "name": "SURESH P.K"
     },
     {
-      "emp_id": "20484",
-      "name": "SURESH R"
-    },
-    {
-      "emp_id": "20618",
-      "name": "SURESH V"
-    },
-    {
       "emp_id": "23852",
       "name": "SURESH V J"
     },
     {
       "emp_id": "24445",
       "name": "SURIYAPRASANTH S"
-    },
-    {
-      "emp_id": "20598",
-      "name": "SURUTHI DEVI R"
     },
     {
       "emp_id": "21595",
@@ -11928,10 +11384,6 @@
     {
       "emp_id": "22108",
       "name": "TAMILSELVAN V"
-    },
-    {
-      "emp_id": "20538",
-      "name": "TAMIZHARASI G"
     },
     {
       "emp_id": "13281",
@@ -12126,10 +11578,6 @@
       "name": "THIRUMOORTHY K"
     },
     {
-      "emp_id": "20781",
-      "name": "THIRUMOORTHY R"
-    },
-    {
       "emp_id": "19615",
       "name": "THIRUNAVUKKARASAN M"
     },
@@ -12154,24 +11602,12 @@
       "name": "THITHYA K"
     },
     {
-      "emp_id": "20467",
-      "name": "THIYAGARAJ J"
-    },
-    {
-      "emp_id": "20584",
-      "name": "THIYAGARAJAN V"
-    },
-    {
       "emp_id": "22103",
       "name": "THIYANESWARAN S"
     },
     {
       "emp_id": "17964",
       "name": "THOMAS THEODORE"
-    },
-    {
-      "emp_id": "22680",
-      "name": "THULASIDHARAN K"
     },
     {
       "emp_id": "12449",
@@ -12332,10 +11768,6 @@
     {
       "emp_id": "23418",
       "name": "VAISHNAVI S"
-    },
-    {
-      "emp_id": "20666",
-      "name": "VALAN P"
     },
     {
       "emp_id": "12929",
@@ -12638,20 +12070,12 @@
       "name": "VIDHYAPATHI C.M"
     },
     {
-      "emp_id": "20694",
-      "name": "VIDHYASHREE M"
-    },
-    {
       "emp_id": "17881",
       "name": "VIDISHA TOMER"
     },
     {
       "emp_id": "10746",
       "name": "VIDYA R"
-    },
-    {
-      "emp_id": "20611",
-      "name": "VIGNESH D"
     },
     {
       "emp_id": "23558",
@@ -12668,10 +12092,6 @@
     {
       "emp_id": "16373",
       "name": "VIGNESH RAJKUMAR L"
-    },
-    {
-      "emp_id": "20577",
-      "name": "VIGNESH S"
     },
     {
       "emp_id": "22947",
@@ -12700,10 +12120,6 @@
     {
       "emp_id": "22924",
       "name": "VIJAY NANDA KUMARAN S"
-    },
-    {
-      "emp_id": "20567",
-      "name": "VIJAY SAI THOTA"
     },
     {
       "emp_id": "10484",
@@ -12938,10 +12354,6 @@
       "name": "VIPIN K M"
     },
     {
-      "emp_id": "22586",
-      "name": "VIPIN MISHRA"
-    },
-    {
       "emp_id": "17076",
       "name": "VIPIN SINGH"
     },
@@ -12970,10 +12382,6 @@
       "name": "VISHAL YADAV"
     },
     {
-      "emp_id": "20509",
-      "name": "VISHNU KUMAR M"
-    },
-    {
       "emp_id": "18409",
       "name": "VISHNU PRIYA A"
     },
@@ -12984,10 +12392,6 @@
     {
       "emp_id": "22477",
       "name": "VISHNUDATH K N"
-    },
-    {
-      "emp_id": "20581",
-      "name": "VISHNUPRIYA GOPINATHAN"
     },
     {
       "emp_id": "22697",
@@ -13060,10 +12464,6 @@
     {
       "emp_id": "21146",
       "name": "VIVEKRAJ S N"
-    },
-    {
-      "emp_id": "20524",
-      "name": "VIVIN JOSE"
     },
     {
       "emp_id": "22855",
@@ -13172,10 +12572,6 @@
     {
       "emp_id": "12386",
       "name": "YOKESH BABU S"
-    },
-    {
-      "emp_id": "20563",
-      "name": "YUGESH KUMAR P"
     },
     {
       "emp_id": "22163",
