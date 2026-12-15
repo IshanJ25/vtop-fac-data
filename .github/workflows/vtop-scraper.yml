@@ -2,7 +2,7 @@ name: VTOP Faculty IDs Scraper
 
 on:
   schedule:
-    - cron: '30 6 * * *' # Runs daily at 12:00PM IST (6:30 AM UTC)
+    - cron: '0 15 */2 * *' # Runs every 2 days at 8:30PM IST
   workflow_dispatch:
 
 permissions:
